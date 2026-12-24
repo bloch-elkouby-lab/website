@@ -19,7 +19,7 @@ permalink: /funding/
 
 {% include card.html
    title="<b>Young Investigator Grant from the American Foundation for Suicide Prevention</b>"
-   description="<b>Title</b>: Enhancing Suicide Risk Assessment and Prevention among Diverse Adolescents Using Virtual Human Interactions<br><b>Amount</b>: $90k <br><b>Grant Number</b>:YIG-0-023-20<br><b>Role</b>: PI<br><b>PI</b>: Igor Galynker, M.D., Ph.D.<br><b>Awarded</b>: October 2021<br><b>Initiated</b>: April 2022"
+   description="<b>Title</b>: Enhancing Suicide Risk Assessment and Prevention among Diverse Adolescents Using Virtual Human Interactions<br><b>Amount</b>: $90k <br><b>Grant Number</b>:YIG-0-023-20<br><b>Role</b>: PI<br><b>Awarded</b>: October 2021<br><b>Initiated</b>: April 2022"
    link="https://afsp.org/grant/enhancing-suicide-risk-assessment-and-prevention-among-diverse-adolescents-using"
    image="/images/Logo afsp.png"
    style="featured"
