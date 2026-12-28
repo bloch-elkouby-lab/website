@@ -80,7 +80,7 @@ permalink: /news/
 {% endcapture %}
 {%
   include feature-carousel.html
-  images="news_events_gallery/new_images/NASPR1.jpg,news_events_gallery/gallery_images/2026NASPR1.jpg, news_events_gallery/gallery_images/2026NASPR2.jpg, news_events_gallery/gallery_images/2026NASPR5.jpg, news_events_gallery/gallery_images/2026NASPR8.jpg, news_events_gallery/gallery_images/2026NASPR9.jpg, news_events_gallery/new_images/NASPR_Farber_SBE.jpeg, news_events_gallery/new_images/NASPR_SBE-Nili.jpg, news_events_gallery/new_images/NASPR2.jpg, news_events_gallery/new_images/NASPR_Alexis.jpg, news_events_gallery/new_images/NASPR Dov Panel.jpg, news_events_gallery/gallery_images/2026NASPR7.jpg "
+  images="news_events_gallery/new_images/NASPR1.jpg,news_events_gallery/gallery_images/2026NASPR1.jpg, news_events_gallery/gallery_images/2026NASPR2.jpg, news_events_gallery/gallery_images/2026NASPR5.jpg, news_events_gallery/gallery_images/2026NASPR8.jpg, news_events_gallery/gallery_images/2026NASPR9.jpg, news_events_gallery/new_images/SPR Research Panel at NYC 2026_ROM.png, news_events_gallery/new_images/NASPR_Farber_SBE.jpeg, news_events_gallery/new_images/NASPR_SBE-Nili.jpg, news_events_gallery/new_images/NASPR2.jpg, news_events_gallery/new_images/NASPR_Alexis.jpg, news_events_gallery/new_images/NASPR Dov Panel.jpg, news_events_gallery/gallery_images/2026NASPR7.jpg "
   title="October 16th, 2026"
   text=text
   flip=false
