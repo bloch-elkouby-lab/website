@@ -114,18 +114,6 @@
   plugin: pubmed.py
   file: pubmed.yaml
 - id: pubmed:41113191
-  title: 'Suicide Crisis Syndrome: examining supporting evidence and barriers to diagnostic
-    validity.'
-  authors:
-  - Igor Galynker
-  - Lisa Cohen
-  - Anna Stefania Prekas
-  - Sarah Bloch-Elkouby
-  - Mary King
-  - Yael Apter Levy
-  publisher: Frontiers in psychiatry
-  date: '2025-09-22'
-  link: https://www.ncbi.nlm.nih.gov/pubmed/41113191
   term: Bloch-Elkouby, S[Author]
   plugin: pubmed.py
   file: pubmed.yaml
@@ -474,20 +462,6 @@
   plugin: pubmed.py
   file: pubmed.yaml
 - id: pubmed:31818767
-  title: 'The Modular Assessment of Risk for Imminent Suicide (MARIS): A validation
-    study of a novel tool for suicide risk assessment.'
-  authors:
-  - Raffaella Calati
-  - Lisa J Cohen
-  - Allison Schuck
-  - Dorin Levy
-  - Sarah Bloch-Elkouby
-  - Shira Barzilay
-  - Paul J Rosenfield
-  - Igor Galynker
-  publisher: Journal of affective disorders
-  date: '2019-12-02'
-  link: https://www.ncbi.nlm.nih.gov/pubmed/31818767
   term: Bloch-Elkouby, S[Author]
   plugin: pubmed.py
   file: pubmed.yaml
